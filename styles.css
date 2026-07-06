@@ -1,0 +1,104 @@
+.top_header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: rgb(227, 228, 228);
+  width: 100%;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  height: 70px;
+  box-sizing: border-box;
+}
+.Menu_Horizontal {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+.Menu_Horizontal li a {
+  text-decoration: none;
+  color: rgb(21, 88, 21);
+  display: block;
+  padding: 15px 12px;
+}
+.Menu_Horizontal li a:hover {
+  color: rgb(7, 214, 169);
+}
+.Menu_Vertical {
+  padding: 0;
+  position: absolute;
+  display: none;
+  list-style: none;
+  width: 200px;
+  background-color: azure;
+  top: 100%;
+  left: 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.Menu_Horizontal li:hover .Menu_Vertical {
+  display: block;
+}
+.logo {
+  display: inline-block;
+}
+
+.logo img {
+  display: block;
+  height: 50px;
+  width: 50px;
+  object-fit: contain;
+}
+
+/* evitar que el contenido quede oculto bajo el header fijo */
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding-top: 70px;
+}
+
+/* posicion relativa para los elementos del menu que contienen submenús */
+.Menu_Horizontal li {
+  position: relative;
+}
+
+/* Menú hamburguesa móvil */
+@media (max-width: 768px) {
+  .top_header {
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: transparent;
+    border: none;
+    font-size: 28px;
+    color: rgb(21, 88, 21);
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+  }
+
+  .Menu_Horizontal {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background-color: rgb(227, 228, 228);
+    width: 100%;
+    padding: 10px 0;
+  }
+
+  .top_header.open .Menu_Horizontal {
+    display: flex;
+  }
+}

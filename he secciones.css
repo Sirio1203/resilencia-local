@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Oxanium:wght@200..800&family=Rationale&display=swap");
+.sec-canales {
+  padding: 20px 40px;
+  background-color:#93E38D;
+  width: 100%;
+}
+.div-gral-canales {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40%;
+  width: 100%;
+}
+.div-canales-text {
+  width: 50%;
+}
+.div-canales-video {
+  width: 50%;
+  text-align: center;
+  justify-content: center;
+  
+}
+.div-canales-text h2 {
+  color: rgb(7, 214, 169);
+}
+.div-canales-text p {
+  color: black;
+  line-height: 1.5;
+  font-size: 16px;
+  text-align: justify;
+}
+.sec-ahorros {
+  padding: 20px;
+  background-color:#A8EDA4 ;
+}
+.div-gral-ahorros {
+  display: flex;
+  justify-content: center;
+  gap:40px;
+  width:100%
+}
+.div-ahorros-text{
+    width: 50%;
+}
+.div-ahorros-img{
+    width: 50%;
+}
+.div-ahorros-text p{
+    color:black;
+    line-height: 1.5;
+    font-size: 16px;
+    text-align: justify;
+
+}
+.div-ahorros-img img{
+    
+    width:50%;
+    display:block;
+    
+}

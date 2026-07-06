@@ -1,0 +1,41 @@
+/* BOTÓN HAMBURGUESA (ESCONDE EN DESKTOP) */
+.menu-toggle {
+  display: none; /* Oculto por defecto */
+  font-size: 2rem; /* Tamaño del ícono hamburguesa */
+  background: none; /* Sin fondo */
+  border: none; /* Sin bordes */
+  cursor: pointer; /* Manito al pasar el mouse */
+  margin-right: 1rem; /* Espacio entre el borde derecho */
+}
+
+/* RESPONSIVE: MÓVILES */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block; /* Mostrar botón hamburguesa en móviles */
+    color: black;
+  }
+
+  /* usar el mismo nombre de clase que en el HTML */
+  .top_header .Menu_Horizontal {
+    display: none; /* Ocultar menú horizontal por defecto */
+    flex-direction: column; /* Mostrarlo en vertical al activarse */
+    width: 100%;
+    background-color: white;
+    position: absolute;
+    top: 70px; /* Debajo del header fijo */
+    left: 0;
+  }
+
+  .top_header.open .Menu_Horizontal {
+    display: flex; /* Mostrar menú cuando el header tenga la clase open */
+  }
+
+  .top_header .Menu_Horizontal li {
+    border-bottom: 1px solid #ccc; /* Líneas separadoras */
+  }
+
+  /* Orden: botón (1), logo (2), menú (3) */
+  .top_header .menu-toggle { order: 1; }
+  .top_header .logo { order: 2; }
+  .top_header .Menu_Horizontal { order: 3; }
+}

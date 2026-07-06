@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ResilenciaLocal</title>
+
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="he secciones.css" />
+    <link rel="stylesheet" href="he formulario.css" />
+    <link rel="stylesheet" href="he pie.css" />
+    <link rel="stylesheet" href="menu_toggle.css" />
+
+  </head>
+
+
+  <body>
+    <nav class="top_header">
+      <!-- BOTÓN HAMBURGUESA (móvil a la izquierda junto al logo) -->
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        &#9776;
+      </button>
+
+      <a href="#" class="logo">
+        <img height="50" width="50" src="images/imagen" alt="logo" />
+      </a>
+      
+
+      <ul class="Menu_Horizontal">
+        <li><a href="#">Canales</a></li>
+        <li><a href="#">Ahorros</a></li>
+
+        <li>
+          <a href="#">Prestamos</a>
+          <ul class="Menu_Vertical">
+            <li><a href="#">Hipotecario</a></li>
+            <li><a href="#">Vivienda</a></li>
+            <li><a href="#">Vehicular</a></li>
+            <li><a href="#">Garantia</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#">Tarjetas</a></li>
+      </ul>
+    </nav>
+
+    <!-- Seccion A -->
+    <section class="sec-canales">
+      <div class="div-gral-canales">
+        <div class="div-canales-text">
+          <h2>FinanSmart</h2>
+
+          <p>
+            Entender y administrar tus finanzas no tiene por qué ser complicado.
+            FinanSmart es una solución integral, disponible tanto en web como en
+            dispositivos móviles, diseñada específicamente para ayudar a los
+            jóvenes a gestionar el uso de su dinero de manera sencilla, clara y
+            efectiva. Descubre herramientas intuitivas que te permitirán
+            planificar, ahorrar y construir un futuro financiero sólido desde
+            hoy mismo.
+          </p>
+
+          <p>
+            Acompañamiento visual: Coloca este texto cerca de una buena
+            fotografía tuya o de un mockup de tu aplicación. También puedes
+            agregar un botón como "Ver mis proyectos", "Contáctame" o "Descargar
+            App".
+          </p>
+        </div>
+
+        <div class="div-canales-video">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/XFL3iF05aq4?si=m1dAfBjC4TQL3-8g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Titulo de la pagina</h2>
+
+      <div class="texto_inicio">
+        <p>
+          Entender y administrar tus finanzas no tiene por qué ser complicado.
+          FinanSmart es una solución integral, disponible tanto en web como en
+          dispositivos móviles, diseñada específicamente para ayudar a los
+          jóvenes a gestionar el uso de su dinero de manera sencilla, clara y
+          efectiva.
+        </p>
+
+        <p>
+          Descubre herramientas intuitivas que te permitirán planificar, ahorrar
+          y construir un futuro financiero sólido desde hoy mismo.
+        </p>
+      </div>
+
+      <!-- Añadir videos e imagenes -->
+      <div class="video_inicio"></div>
+    </section>
+
+    <section class="sec-ahorros">
+      <div class="div-gral-ahorros">
+        <div class="div-ahorros-text">
+          <h2>Controla tu dinero, construye tu futuro</h2>
+
+          <p>
+            FinanSmart te ayuda a organizar tus ingresos, gastos y ahorros de
+            manera fácil y rapido.
+          </p>
+
+          <p>
+            Aprende a tomar mejores decisiones financieras desde tu celular o
+            computadora, sin complicarte.
+          </p>
+        </div>
+
+        <div class="div-ahorros-img">
+          <img src="images/imagen2.jpg" alt="Imagen" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulario -->
+    <section class="seccion-formulario">
+      <div class="div-gral-formulario">
+        <h2>Registro</h2>
+        <p>Agregar parrafo</p>
+
+        <form class="formulario">
+          <!-- Caja de texto -->
+          <div class="campo">
+            <label for="nombres">Nombres Completos</label>
+            <input
+              type="text"
+              id="nombres"
+              name="nombres"
+              placeholder="Ingrese nombres y apellidos"
+            />
+          </div>
+
+          <!-- Lista desplegable -->
+          <div class="campo">
+            <label for="agencia">Agencia:</label>
+
+            <select id="agencia" name="agencia">
+              <option value="">Seleccione una agencia</option>
+              <option value="lima">Lima</option>
+              <option value="surco">Surco</option>
+              <option value="ventanilla">Ventanilla</option>
+              <option value="VillaMaria">Villa Maria</option>
+            </select>
+          </div>
+
+          <!-- Lista checkbox -->
+          <div class="campo">
+            <label>Intereses:</label>
+
+            <ul class="lista-checkbox">
+              <li>
+                <label>
+                  <input
+                    type="checkbox"
+                    name="intereses"
+                    value="financiamiento"
+                  />
+                  Financiamiento
+                </label>
+              </li>
+
+              <li>
+                <label>
+                  <input type="checkbox" name="intereses" value="hipoteca" />
+                  Hipoteca
+                </label>
+              </li>
+
+              <li>
+                <label>
+                  <input
+                    type="checkbox"
+                    name="intereses"
+                    value="refinanciamiento"
+                  />
+                  ReFinanciamiento
+                </label>
+              </li>
+
+              <li>
+                <label>
+                  <input type="checkbox" name="intereses" value="prestamos" />
+                  Prestamos
+                </label>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Lista radiobutton -->
+          <div class="campo">
+            <label>Sexo:</label>
+
+            <ul class="lista-radio">
+              <li>
+                <label>
+                  <input type="radio" name="sexo" value="M" />
+                  Masculino
+                </label>
+              </li>
+
+              <li>
+                <label>
+                  <input type="radio" name="sexo" value="F" />
+                  Femenino
+                </label>
+              </li>
+
+              <li>
+                <label>
+                  <input type="radio" name="sexo" value="P" />
+                  Prefiero no decirlo
+                </label>
+              </li>
+            </ul>
+          </div>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+    <!--Pie de Pagina-->
+    <footer class="pie-pagina">
+      <section class="sec-pie">
+        <div class="div-pie conocenos">
+          <h3>conocenos</h3>
+          <p>FinanSmart es una plataforma que ayuda a los jovenes a organizar sus ingresos, gastos y ahorros de manera sencilla.</p>
+        </div>
+        <section id="footer">
+          <footer class="footer">
+            <div class="footer-container">
+              <!-- Logo y nombre de sitio -->
+              <div class="footer-brand">
+                <img src="images/descarga.png" alt="Logo" class="footer-logo" />
+                <p>SENATI</p>
+                <small>© 2025 Todos los derechos reservados</small>
+              </div>
+    
+              <!-- Enlaces legales -->
+              <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="/documentos/29733.pdf"target="_blank"
+                  >Política de Privacidad</a
+                >
+                <!-- Dentro de href llama a un documento pdf con la poltica-->
+                <a href="https://www.iubenda.com/es/help/37616-que-son-los-terminos-y-condiciones-y-para-que-sirven/" target="_blank">Términos y Condiciones</a>
+                <!-- Dentro de href llama a un documento pdf con los terminos y condiciones-->
+                <a href="/documentos/Ley Nº 29733.pdf" target="_blank">Protección de Datos</a>
+              </div>
+    
+              <!-- Redes sociales con íconos personalizados -->
+              <div class="footer-social">
+                <h4>Síguenos</h4>
+                <a href="#"
+                  ><img
+                    src="https://cdn-icons-png.flaticon.com/512/145/145802.png"
+                    alt="Facebook"
+                    class="social-icon"
+                /></a>
+                <a href="#"
+                  ><img
+                    src="https://cdn-icons-png.flaticon.com/512/145/145812.png"
+                    alt="Instagram"
+                    class="social-icon"
+                /></a>
+                <a href="#"
+                  ><img
+                    src="https://cdn-icons-png.flaticon.com/512/145/145807.png"
+                    alt="LinkedIn"
+                    class="social-icon"
+                /></a>
+                <a href="#"
+                  ><img
+                    src="https://cdn-icons-png.flaticon.com/512/145/145806.png"
+                    alt="Twitter"
+                    class="social-icon"
+                /></a>
+              </div>
+            </div>
+          </footer>
+        </section>
+    
+    <script src="menu_toggle.js"></script>
+  </body>
+
+</html>
